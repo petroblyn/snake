@@ -19,6 +19,9 @@ export default defineConfig({
       strictPort: true,
     },
   },
+  nitro: {
+    preset: "render-com",
+  },
   tanstackStart: {
     server: { entry: "server" },
   },
